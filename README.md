@@ -1,4 +1,17 @@
-# Stock rules: a practice repository
+# FDE practice repository
+
+One practice repository for two lessons. Nothing here is real work or a real seller.
+
+## Lesson P2: add your name
+
+1. Fork this repository, then clone your fork.
+2. Make a branch.
+3. Add one file, `names/<your-github-handle>.md`, with one line in it: the name or handle you want classmates to see.
+4. Commit, push the branch to your fork, and open a pull request against this repository's `main`.
+
+Change nothing else. One new file per person means no two pull requests touch the same file. Anything you put here can be seen by everyone who can see this repository. A handle is enough.
+
+## Lesson S02: stock rules
 
 Practice code for lesson S02. A tiny module of stock rules for an online seller, on made-up numbers. Nothing here is real work or a real seller.
 
