@@ -109,7 +109,7 @@ All of the behaviour in this section is assumed.
 
 ## 7. Open questions
 
-1. **Technology:** Python (pygame) or HTML + CSS + JavaScript? The rules above are the same for both. Only the place where the high score is saved changes: a small file for Python, or browser storage for HTML.
+1. **Technology:** decided: Python, using pygame-ce. The high score is saved to a small file, `highscore.txt`.
 2. **Starting values:** are the defaults in section 3 fine, or does the assignment set its own?
 3. **Screen:** the sketch was cut off after its first line. If it shows anything different from section 4, the layout should follow the original sketch.
 4. **Repository:** none is connected to the project, so this document assumes a start from scratch.
