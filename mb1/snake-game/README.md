@@ -31,4 +31,7 @@ The plan is in `Design/snake-game/`.
 
 ## What I learned
 
-TODO: write this in your own words before opening the pull request.
+- **Game loop:** each move sets a timer for the next one, so the snake can speed up as the score rises.
+- **Keyboard input:** a new direction has to be compared with the snake's last move, not the last key pressed. Otherwise two quick keys can turn the snake back into itself.
+- **Collisions:** the tail's square is safe to move into, because the tail leaves it in the same step.
+- **Saving data:** `localStorage` keeps the best score after the browser closes, but the saved value has to be checked before it is used.
