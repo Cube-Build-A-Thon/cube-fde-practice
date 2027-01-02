@@ -22,6 +22,31 @@ python mb1/expense-tracker/main.py
 
 Your expenses are saved in `expenses.json`, next to `main.py`. Git ignores that file.
 
+## Example
+
+```
+Expense tracker. Type help to see the commands.
+> add 2026-12-29 250 food "lunch"
+Saved with ID 1.
+> add 2026-12-29 -10 food "test"
+Error: '-10' is not a valid amount. Use a number above 0, such as 250 or 250.50.
+> add 2026-12-30 100 travel
+Saved with ID 2.
+> budget 300
+Your monthly budget is 300.00.
+> summary 2026-12
+food    250.00
+travel  100.00
+TOTAL   350.00
+WARNING: you are 50.00 over your budget for 2026-12.
+> list
+ID  Date        Amount  Category  Note
+ 2  2026-12-30  100.00  travel
+ 1  2026-12-29  250.00  food      lunch
+> quit
+Goodbye.
+```
+
 ## Test it
 
 From the `cube-fde-practice` folder:
