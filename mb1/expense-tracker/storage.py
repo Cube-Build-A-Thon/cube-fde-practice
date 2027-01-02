@@ -3,6 +3,8 @@
 import json
 import os
 
+from tracker import parse_amount, parse_category, parse_date
+
 
 def empty_data():
     return {"next_id": 1, "budget": None, "expenses": []}
@@ -29,6 +31,18 @@ def load_data(path):
         or not isinstance(data.get("expenses"), list)
     ):
         raise ValueError(message)
+    try:
+        if data["budget"] is not None:
+            parse_amount(data["budget"])
+        for expense in data["expenses"]:
+            if not isinstance(expense.get("id"), int) or not isinstance(expense.get("note"), str):
+                raise ValueError(message)
+            parse_date(expense["date"])
+            parse_amount(expense["amount"])
+            if parse_category(expense["category"]) != expense["category"]:
+                raise ValueError(message)
+    except (ValueError, TypeError, KeyError, AttributeError):
+        raise ValueError(message) from None
     return data
 
 
