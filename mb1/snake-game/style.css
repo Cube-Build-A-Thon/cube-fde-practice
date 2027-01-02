@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  padding: 16px;
+  background: #16211c;
+  color: #e8f0ea;
+  font-family: system-ui, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 12px;
+}
+
+.scores {
+  display: flex;
+  justify-content: space-between;
+  max-width: 400px;
+  margin: 0 auto 8px;
+  font-size: 18px;
+}
+
+/* The message sits on top of the canvas, so the board is its anchor. */
+.board {
+  position: relative;
+  max-width: 400px;
+  margin: 0 auto;
+  border: 2px solid #6fae84;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  background: #0d1511;
+}
+
+#message {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.65);
+  font-size: 22px;
+  line-height: 1.5;
+  white-space: pre-line; /* lets "\n" in the text start a new line */
+}
+
+/* No text means no dark layer over the game. */
+#message:empty {
+  display: none;
+}
+
+#warning {
+  color: #ffcf70;
+}
