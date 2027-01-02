@@ -1,13 +1,13 @@
 # Snake game: design
 
-Status: draft for vyshu to review, 30 December 2026.
+Status: draft for the project owner to review, 30 December 2026.
 Based on `requirements.md`. Codes such as R3 and E8 refer to the rules and error cases there.
 
 ## 1. Language and libraries
 
 | Choice | What we use | Why |
 |---|---|---|
-| Language | Python 3.11 or newer | Chosen by vyshu |
+| Language | Python 3.11 or newer | Chosen by the project owner |
 | Window, keys and drawing | pygame, installed as `pygame-ce` | The code still says `import pygame`. The original `pygame` package has no ready-made install for Python 3.14 or newer, and `pygame-ce` does |
 | Saving the high score | A small text file, `highscore.txt` | Simple, and you can open it to look |
 | Tests | `pytest` | Short, easy-to-read tests |

@@ -1,6 +1,6 @@
 # Snake game: requirements
 
-Status: draft for vyshu to review, 30 December 2026.
+Status: draft for the project owner to review, 30 December 2026.
 Items marked **(assumed)** were not in the original rules. They are suggested defaults and are easy to change.
 
 ## 1. Goal
