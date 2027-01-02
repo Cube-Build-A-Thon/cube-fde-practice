@@ -1,6 +1,6 @@
 # Expense Tracker: design
 
-Status: draft for vyshu to review, 31 December 2026.
+Status: draft for the project owner to review, 31 December 2026.
 Based on `requirements.md`. Codes such as R3 and E8 refer to the rules and error cases there.
 
 ## 1. Language and libraries

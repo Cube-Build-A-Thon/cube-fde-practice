@@ -1,6 +1,6 @@
 # Expense Tracker: requirements
 
-Status: draft for vyshu to review, 31 December 2026.
+Status: draft for the project owner to review, 31 December 2026.
 Items marked **(assumed)** were not in the original rules. They are suggested defaults and are easy to change.
 
 ## 1. Goal
@@ -24,7 +24,7 @@ It is done when every check in section 7 passes.
 
 ## 3. How it looks and what you enter
 
-The program shows a menu and stays open until you choose Exit (chosen by vyshu). The single monthly budget was also chosen by vyshu. The other details in this section are **(assumed)**.
+The program shows a menu and stays open until you choose Exit (chosen by the project owner). The single monthly budget was also chosen by the project owner. The other details in this section are **(assumed)**.
 
 ```
 Expense Tracker
@@ -166,6 +166,6 @@ Total        2150.50
 
 | Question | Answer | Who decided |
 |---|---|---|
-| How is the program used? | A menu that stays open | vyshu, 31 December 2026 |
-| What does the budget cover? | One budget for all spending, the same every month until changed | vyshu, 31 December 2026 |
-| How do categories work? | A fixed list: Food, Transport, Bills, Shopping, Health, Fun, Other | **Assumed.** vyshu can change this. Typing any category would change section 3, E3 and its check |
+| How is the program used? | A menu that stays open | Project owner, 31 December 2026 |
+| What does the budget cover? | One budget for all spending, the same every month until changed | Project owner, 31 December 2026 |
+| How do categories work? | A fixed list: Food, Transport, Bills, Shopping, Health, Fun, Other | **Assumed.** The project owner can change this. Typing any category would change section 3, E3 and its check |
